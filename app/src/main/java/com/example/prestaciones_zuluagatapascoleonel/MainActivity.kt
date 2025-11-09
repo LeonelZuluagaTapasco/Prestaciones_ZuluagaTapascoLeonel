@@ -13,12 +13,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.prestaciones_zuluagatapascoleonel.ui.theme.Prestaciones_ZuluagaTapascoLeonelTheme
 
-import android.os.Bundle
-import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
+
+
+
 import androidx.activity.viewModels
-import com.example.prestaciones_zuluagatapascoleonel.PrestacionesScreen
-import com.example.prestaciones_zuluagatapascoleonel.PrestacionesViewModel
+import com.example.prestaciones_zuluagatapascoleonel.ui.PrestacionesScreen
+import com.example.prestaciones_zuluagatapascoleonel.viewmodel.PrestacionesViewModel
 
 class MainActivity : ComponentActivity() {
     private val vm: PrestacionesViewModel by viewModels()

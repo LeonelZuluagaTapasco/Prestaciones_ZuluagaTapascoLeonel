@@ -1,4 +1,4 @@
-package com.example.prestaciones_zuluagatapascoleonel
+package com.example.prestaciones_zuluagatapascoleonel.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -11,7 +11,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.example.prestaciones_zuluagatapascoleonel.PrestacionesViewModel
+import com.example.prestaciones_zuluagatapascoleonel.viewmodel.PrestacionesViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

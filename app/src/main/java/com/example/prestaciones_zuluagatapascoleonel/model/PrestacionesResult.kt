@@ -1,4 +1,4 @@
-package com.example.prestaciones_zuluagatapascoleonel
+package com.example.prestaciones_zuluagatapascoleonel.model
 
 data class PrestacionesResult(
     val auxilioTransporte: Double,

@@ -1,8 +1,8 @@
-package com.example.prestaciones_zuluagatapascoleonel
+package com.example.prestaciones_zuluagatapascoleonel.viewmodel
 
 import androidx.compose.runtime.*
 import androidx.lifecycle.ViewModel
-import com.example.prestaciones_zuluagatapascoleonel.PrestacionesResult
+import com.example.prestaciones_zuluagatapascoleonel.model.PrestacionesResult
 import java.text.NumberFormat
 import java.util.*
 import kotlin.math.round
